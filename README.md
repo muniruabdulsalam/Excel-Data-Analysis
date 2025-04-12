@@ -18,6 +18,13 @@ To analyze the dataset and extract actionable insights to help YouTube content c
 
 ### 📈 Visualizations And Questions Answered (EDA)
 
+![image](https://github.com/user-attachments/assets/cf8552a9-871e-417d-a934-95c43e425263)
+
+![image](https://github.com/user-attachments/assets/94c02bd6-7f00-4a17-a8dc-1042d3914c49)
+
+![image](https://github.com/user-attachments/assets/fa4d9d8b-3290-4bfb-9db7-2c5692c49d5a)
+
+
 - Is there a correlation between average video length and engagement score?
 - What characteristics define the top 10% of channels by engagement score?
 - Are AI-generated content channels performing better or worse in terms of Content Value Index and Engagement Score?
