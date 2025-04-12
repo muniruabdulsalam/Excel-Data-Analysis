@@ -11,12 +11,21 @@ Each project explores datasets from various fields and includes dashboards that 
 
 To analyze the dataset and extract actionable insights to help YouTube content creators improve audience engagement, optimize content strategies and benchmark performance against top channels.
 
+### Data Preparation
+- Data loading and inspection
+- Data cleaning and formatting
+- Data filtering
+
 ### 📈 Visualizations And Questions Answered (EDA)
 
 - Is there a correlation between average video length and engagement score?
 - What characteristics define the top 10% of channels by engagement score?
 - Are AI-generated content channels performing better or worse in terms of Content Value Index and Engagement Score?
 
+### Result From The Analysis
+1. No significant correlation between average video length and audience engagement, suggesting creators should focus on optimizing other content elements like quality, relevance, and viewer interaction.
+2. Less AI-generated content is used by the top 10% of channels, indicating that viewers prefer a blend of automated and human-generated content.  Videos about quantum computing are slightly differentiating interaction.  Instead of over relying on AI, creators should concentrate on quality, timing, and interactivity.
+3. Channels using AI-generated content often have higher content value ratings due to improved technical coverage and clarity. However, stations with minimal AI use have higher audience engagement. To maintain high value and engagement, content producers should balance AI usage with human voice, narrative, and emotional touch.
 
 ### Dataset Source: Kaggle
 
